@@ -21,7 +21,7 @@ source_profile=staging
 
 ## Install Gen3 Resources on AWS
 
-The following commands are an example of using Cloud Automation to set up a staging deployment using config files from an existing development deployment. The same pattern would apply for any other deployment given an existing setup (e.g. setting up a staging environment using an existing staging environment).
+The following commands are an example of using Cloud Automation to set up a staging deployment using config files from an existing development deployment. The same pattern would apply for any other deployment given an existing setup (e.g. setting up a production environment using an existing staging environment).
 
 ```sh
 # Take on the staging profile identity
