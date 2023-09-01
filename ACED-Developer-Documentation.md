@@ -15,6 +15,6 @@ Explore the [Getting Started](./getting-started) page for steps on setting up a 
 
 ## User Documentation
 
-See the [User Documentation Site](aced-idp.github.io) for instructions on using the ACED site as an end user, including project management and data upload/download. 
+See the [User Documentation Site](https://aced-idp.github.io) for instructions on using the ACED site as an end user, including project management and data upload/download. 
 
 <a href="https://aced-idp.org">![Main landing page for ACED IDP](./images/main-page.png)</a>
