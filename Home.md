@@ -4,6 +4,8 @@ This collection of documents includes instructions on setting up, managing, and 
 
 Explore the [Getting Started](./getting-started) page for steps on setting up a development environment! 
 
+<a href="https://aced-idp.org">![Main landing page for ACED IDP](./images/main-page.png)</a>
+
 ## ACED Commons Deployments & Sites
 
 | Deployment     | Site                                                                           |
@@ -12,8 +14,6 @@ Explore the [Getting Started](./getting-started) page for steps on setting up a 
 | Staging        | [staging.aced-idp.org](https://staging.aced-idp.org)                           |
 | Development    | [development.aced-idp.org](https://development.aced-idp.org)                   |
 | Status Monitor | [aced-idp.github.io/status-monitor](https://aced-idp.github.io/status-monitor) |
-
-<a href="https://aced-idp.org">![Main landing page for ACED IDP](./images/main-page.png)</a>
 
 ## User Documentation
 
