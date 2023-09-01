@@ -13,8 +13,9 @@ Explore the [Getting Started](./getting-started) page for steps on setting up a 
 | Development    | [development.aced-idp.org](https://development.aced-idp.org)                   |
 | Status Monitor | [aced-idp.github.io/status-monitor](https://aced-idp.github.io/status-monitor) |
 
+<a href="https://aced-idp.org">![Main landing page for ACED IDP](./images/main-page.png)</a>
+
 ## User Documentation
 
 See the [User Documentation Site](aced-idp.github.io) for instructions on using the ACED site as an end user, including project management and data upload/download. 
 
-<a href="https://aced-idp.org">![Main landing page for ACED IDP](./images/main-page.png)</a>
