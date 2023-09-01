@@ -1,5 +1,3 @@
-# Managing the Deployments
-
 Deployment of the commons can be done through the Makefile, with all available commands accessible through the `make help` command:
 
 ```sh
