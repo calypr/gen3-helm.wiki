@@ -1,5 +1,3 @@
-# Managing the Pods
-
 ## Listing Pods
 
 To list all pods run the `kubectl get pods` command:
