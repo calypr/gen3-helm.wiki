@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Install Rancher
 
 Install Rancher Desktop from [Github Releases page](https://github.com/rancher-sandbox/rancher-desktop/releases/latest)
