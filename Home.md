@@ -1,4 +1,6 @@
-# Welcome to the ACED Documentation!
+# Welcome to the ACED Developer Documentation!
+
+This collection of documents includes instructions on setting up, managing, and updating the ACED Gen3 Data Commons.
 
 ## ACED Commons Deployments & Sites
 
@@ -9,14 +11,8 @@
 | Development    | [development.aced-idp.org](https://development.aced-idp.org)                   |
 | Status Monitor | [aced-idp.github.io/status-monitor](https://aced-idp.github.io/status-monitor) |
 
+## User Documentation
 
-## File Download
-
-See the [ACED File Download](./ACED-file-download.md) page for instructions on downloading files using a file manifest.
+See the [User Documentation Site](aced-idp.github.io) for instructions on using the ACED site as an end user, including project management and data upload/download. 
 
 <a href="https://aced-idp.org">![Main landing page for ACED IDP](./images/main-page.png)</a>
-
-## Source
-
-The code for this site lives [github.com/ACED-IDP/aced-idp.github.io](https://github.com/ACED-IDP/aced-idp.github.io) and is built with [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
-
