@@ -1,4 +1,4 @@
-  * [Home](./ACED Developer Documentation)
+  * [Home](./aced-developer-documentation)
   * [Getting Started](./getting-started)
   * [Pod Management](./pod-management)
   * [Deployment Management](./deployment-management)
