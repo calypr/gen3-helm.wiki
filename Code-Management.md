@@ -1,5 +1,3 @@
-# Code Management and Troubleshooting
-
 ## Branching Strategy
 
 The typical flow for deployments and testing follows a [Gitflow-like](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) pattern outlined below, whereby:
