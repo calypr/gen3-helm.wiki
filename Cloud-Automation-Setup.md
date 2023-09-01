@@ -1,5 +1,3 @@
-# Cloud Automation Setup
-
 The Cloud Automation steps are run from a dedicated Ubuntu host in order to minimize potential differences between host environments.
 
 ```sh
