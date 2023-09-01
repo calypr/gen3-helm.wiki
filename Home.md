@@ -2,6 +2,8 @@
 
 This collection of documents includes instructions on setting up, managing, and updating the ACED Gen3 Data Commons.
 
+Explore the [Getting Started](./getting-started) page for steps on setting up a starting a development environment! 
+
 ## ACED Commons Deployments & Sites
 
 | Deployment     | Site                                                                           |
