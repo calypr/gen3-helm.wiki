@@ -15,7 +15,7 @@ credential_source = Ec2InstanceMetadata
 [profile staging]
 output = json
 region = us-west-2
-role_arn = arn:aws:iam::119548034047:role/ACC-8940
+role_arn = arn:aws:iam::<AWS IAM ROLE>
 source_profile=staging
 ```
 
