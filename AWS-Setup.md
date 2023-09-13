@@ -1,6 +1,4 @@
-# AWS Setup
-
-## EKS Node Group
+# EKS Node Group
 
 <https://us-west-2.console.aws.amazon.com/eks/home?region=us-west-2#/clusters/aced-commons-production>
 
@@ -8,7 +6,7 @@ Compute > Add node group
 
 ![Creating a node group for AWS EKS](./images/aws-eks-node-group.png)
 
-### Node group configuration
+## Node group configuration
 
 Name
 `aced-commons-production-nodes`
@@ -16,7 +14,7 @@ Name
 Node IAM role
 `eks_aced-commons-production_workers_role`
 
-### Node group compute configuration
+## Node group compute configuration
 
 AMI type
 `Amazon Linux 2 (AL2_x86_64)`
@@ -30,7 +28,7 @@ Instance types
 Disk size
 `20 GB`
 
-### Node group scaling configuration
+## Node group scaling configuration
 
 Desired size
 `2`
@@ -41,12 +39,12 @@ Minimum size
 Maximum size
 `4`
 
-### Node group update configuration
+## Node group update configuration
 
 Maximum unavailable
 `1`
 
-### Node group network configuration
+## Node group network configuration
 
 Subnets
 `eks_public_0`
@@ -62,7 +60,7 @@ EC2 Key Pair
 Allow remote access from
 `All`
 
-## ETL Node Group
+# ETL Node Group
 
 Create a new node group with 100GB of storage for use by the ETL pod and update the `nodeSelector` value in the ETL yaml file:
 
@@ -75,36 +73,36 @@ The ETL pod should not be ready for deployment!
 
 Note: if the node or nodes in a given node group do not have egress or network access then the `kubectl coredon` command can be used to disable the node group in order to prevent scheduling nodes to that group.
 
-## RDS (Aurora)
+# RDS (Aurora)
 
 <https://us-west-2.console.aws.amazon.com/rds/home?region=us-west-2#>
 
 ![Creating a database for AWS RDS](./images/aws-rds.png)
 
-### Engine options
+## Engine options
 
 `Show versions that support Serverless v2`
 
 Aurora PostgreSQL (Compatible with PostgreSQL 14.6)
 
-### Templates
+## Templates
 Production
 
-### Settings
+## Settings
 
 DB cluster identifier
 aced-commons-development-aurora
 
 Manage master credentials in AWS Secrets Manager
 
-### Settings
+## Settings
 
 DB cluster identifier
 aced-commons-development-aurora
 
 Manage master credentials in AWS Secrets Manager
 
-### Instance configuration
+## Instance configuration
 
 DB instance class
 `Serverless v2`
@@ -115,12 +113,12 @@ Minimum ACUs
 Maximum ACUs
 `10 (20 GiB)`
 
-### Availability & durability
+## Availability & durability
 
 Create an Aurora Replica or Reader node in a different AZ (recommended for scaled availability)
 Creates an Aurora Replica for fast failover and high availability.
 
-### Connectivity
+## Connectivity
 
 Don’t connect to an EC2 compute resource
 
@@ -136,11 +134,11 @@ VPC security group (firewall)
 Existing VPC security groups
 `Local`, `Default`
 
-### Database authentication
+## Database authentication
 
 IAM database authentication
 
-### Additional Configuration
+## Additional Configuration
 
 Backup retention period
 `14 days`
@@ -177,7 +175,7 @@ global:
       port: 5432
 ```
 
-## ElasticSearch (OpenSearch)
+# ElasticSearch (OpenSearch)
 
 ```json
 {
@@ -217,11 +215,11 @@ aws-es-proxy:
     awsSecretAccessKey: "<SECRET ACCESS KEY>"
 ```
 
-## Bucket setup
+# Bucket setup
 
 > Unlike our compose services environment, where docker-compose was responsible for Gen3 and S3 (minio) configurations,  our k8s environment only has responsibility for Gen3 services and dependencies.   S3, whether AWS or Minio based is handled externally.
 
-### Current staging setup
+## Current staging setup
 
 * OHSU - minio setup documented [here](https://ohsuitg-my.sharepoint.com/:t:/r/personal/walsbr_ohsu_edu/Documents/aced-1-minio.md?csf=1&web=1&e=iL5PmW)
 
@@ -251,13 +249,13 @@ This buckets serve as a template for our storage buckets but won't actually be u
   - aced-production-stanford-data-bucket
   - aced-production-ucl-data-bucket
 
-## Certificate
+# Certificate
 
 Creating a [certificate in AWS](https://us-west-2.console.aws.amazon.com/acm/home?region=us-west-2#/certificates/list) requires DNS validation through the domain registrar (e.g. Google Domains). For our purposes we'll create a certificate that has the following domain names:
 - `aced-idp.org`
 - `*.aced-idp.org`
 
-## Install Load Balancer Controller
+# Install Load Balancer Controller
 
 https://docs.aws.amazon.com/eks/latest/userguide/aws-load-balancer-controller.html
 
@@ -291,7 +289,7 @@ kubectl get deployment -n kube-system aws-load-balancer-controller
 # aws-load-balancer-controller   2/2     2            2           84s
 ```
 
-## Deploy with Helm
+# Deploy with Helm
 
 ```sh
 # https://docs.aws.amazon.com/eks/latest/userguide/create-kubeconfig.html

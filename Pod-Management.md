@@ -1,4 +1,4 @@
-## Listing Pods
+# Listing Pods
 
 To list all pods run the `kubectl get pods` command:
 
@@ -11,7 +11,7 @@ local-postgresql-0                                1/1     Running
 ...
 ```
 
-## Describing Pods
+# Describing Pods
 
 To get more info from a pod run the `kubectl describe` command (especially helpful for debugging failing pods):
 
@@ -22,7 +22,7 @@ Namespace:              default
 ...
 ```
 
-## Logging Pods
+# Logging Pods
 
 To output the logs of a running pod run the `kubectl logs` command:
 
@@ -36,7 +36,7 @@ fi
 ...
 ```
 
-### Execing Into Pods
+## Execing Into Pods
 
 To exec into a running pod run the `kubectl exec` command. For instance to exec into the Portal pod we'd run the following:
 
@@ -45,7 +45,7 @@ To exec into a running pod run the `kubectl exec` command. For instance to exec 
 root@portal-deployment-<POD ID>:/data-portal# exit
 ```
 
-## Restarting Pods
+# Restarting Pods
 
 To restart a pod run the `kubectl rollout restart` command:
 
@@ -53,7 +53,7 @@ To restart a pod run the `kubectl rollout restart` command:
 ➜ kubectl rollout restart deployment/portal-deployment
 ```
 
-## Listing Contexts
+# Listing Contexts
 
 To list the current kubernetes context run the `kubectl config current-context` command:
 
@@ -73,7 +73,7 @@ CURRENT   NAME
 *         rancher-desktop
 ```
 
-## Listing Secrets
+# Listing Secrets
 
 ```sh
 kubectl get secrets
@@ -82,7 +82,7 @@ kubectl get secrets
 kubectl get pods -o json | jq '.items[].spec.containers[].env[]?.valueFrom.secretKeyRef.name' | grep -v null | sort | uniq
 ```
 
-## Counting pods neither Running or Completed
+# Counting pods neither Running or Completed
 
 ```sh
 kubectl get pods --all-namespaces | grep -v Running | grep -v Completed  | grep -v NAMES | wc -l

@@ -12,9 +12,9 @@ clean                Delete all existing deployments, configmaps, and secrets
 help                 Show this help message
 ```
 
-## Deployment Management
+# Deployment Management
 
-### Updating
+## Updating
 
 To manually update the Charts from the local Helm repository (e.g. `./gen3-helm`), run the following:
 
@@ -24,7 +24,7 @@ Hang tight while we grab the latest from your chart repositories...
 Update Complete. ⎈Happy Helming!⎈
 ```
 
-### Deploying Local
+## Deploying Local
 
 Switch to the Local (Rancher Desktop) kubernetes context:
 
@@ -41,7 +41,7 @@ Deploying local
 Release "local" has been upgraded. Happy Helming!
 ```
 
-### Deploying Development
+## Deploying Development
 
 Switch to the development kubernetes context:
 
@@ -58,7 +58,7 @@ Deploying development
 Release "development" has been upgraded. Happy Helming!
 ```
 
-### Deploying Staging
+## Deploying Staging
 
 Switch to the staging kubernetes context:
 
@@ -75,7 +75,7 @@ Deploying staging
 Release "staging" has been upgraded. Happy Helming!
 ```
 
-### Deploying Production
+# Deploying Production
 
 Switch to the production kubernetes context:
 
@@ -92,7 +92,7 @@ Deploying production
 Release "production" has been upgraded. Happy Helming!
 ```
 
-### Cleaning
+# Cleaning
 
 To uninstall the deployment and remove all secrets and configmaps from the current context run the `make clean` command:
 

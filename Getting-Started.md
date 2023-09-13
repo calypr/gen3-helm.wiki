@@ -1,4 +1,4 @@
-## Install Rancher
+# Install Rancher
 
 Install Rancher Desktop from [Github Releases page](https://github.com/rancher-sandbox/rancher-desktop/releases/latest)
 
@@ -9,7 +9,7 @@ echo 'sudo sysctl -p' | rdctl shell
 # vm.max_map_count = 262144
 ```
 
-### Increase Elasticsearch Memory
+## Increase Elasticsearch Memory
 
 As referenced in the [Gen3 developer docs](gen3_developer_environments.md#elasticsearch-error), Elasticsearch may output an error regarding too low of `max virtual memory` —
 
@@ -30,13 +30,13 @@ sysctl vm.max_map_count
 # vm.max_map_count = 262144
 ```
 
-## Install Kubernetes
+# Install Kubernetes
 
 ```sh
 brew install kubectl
 ```
 
-## Install Helm
+# Install Helm
 
 ```sh
 brew install helm
@@ -44,7 +44,7 @@ helm repo add gen3 https://helm.gen3.org
 helm repo update
 ```
 
-## Clone the gen3-helm codebase
+# Clone the gen3-helm codebase
 
 ```sh
 # Clone gen3-helm 
@@ -52,7 +52,7 @@ git clone https://github.com/ACED-IDP/gen3-helm
 cd gen3-helm
 ```
 
-## Switch to the Local (Rancher Desktop) Kubernetes Context
+# Switch to the Local (Rancher Desktop) Kubernetes Context
 
 ```sh
 # This step must be done in the `gen3-helm` directory cloned in the previous step
@@ -64,7 +64,7 @@ Change Secrets link to local? [y/N]: y
 # Changing Secrets link to Secrets.local
 ```
 
-## Deploy the ACED Commons
+# Deploy the ACED Commons
 
 ```sh
 # Uninstall any previous version
@@ -77,7 +77,7 @@ make update
 make local
 ```
 
-## ACED Specific Files
+# ACED Specific Files
 
 * gitops.json - Controls windmill UI configuration - see values.yaml
   Gitops values are encoded as a json string under portal.gitops.json

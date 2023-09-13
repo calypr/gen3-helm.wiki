@@ -1,4 +1,4 @@
-## Branching Strategy
+# Branching Strategy
 
 The typical flow for deployments and testing follows a [Gitflow-like](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) pattern outlined below, whereby:
 
@@ -8,11 +8,11 @@ The typical flow for deployments and testing follows a [Gitflow-like](https://ww
 
 ![Git branching strategy](./images/git-branches.png)
 
-## Syncing Divergence
+# Syncing Divergence
 
 Sometimes development in one context may supersede or diverge from other contexts (e.g. new feature) 
 
-## Future Plans
+# Future Plans
 
 - Automate the switching of contexts and Secrets folders in the single `make command`:
 

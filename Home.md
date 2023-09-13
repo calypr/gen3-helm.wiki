@@ -1,4 +1,4 @@
-## Welcome to the ACED Developer Documentation!
+# Welcome to the ACED Developer Documentation!
 
 This collection of documents includes instructions on setting up, managing, and updating the ACED Gen3 Data Commons.
 
@@ -6,7 +6,7 @@ This collection of documents includes instructions on setting up, managing, and 
 
 Explore the [Getting Started](./getting-started) page for steps on setting up a development environment! 
 
-## ACED Commons Deployments & Sites
+# ACED Commons Deployments & Sites
 
 | Deployment     | Site                                                                           |
 | -------------- | ------------------------------------------------------------------------------ |
@@ -15,7 +15,7 @@ Explore the [Getting Started](./getting-started) page for steps on setting up a 
 | Development    | [development.aced-idp.org](https://development.aced-idp.org)                   |
 | Status Monitor | [aced-idp.github.io/status-monitor](https://aced-idp.github.io/status-monitor) |
 
-## User Documentation
+# User Documentation
 
 See the [User Documentation Site](https://aced-idp.github.io) for instructions on using the ACED site as an end user, including project management and data upload/download. 
 
