@@ -11,18 +11,27 @@ https://github.com/uc-cdis/cdis-data-client/pull/123
 Gen3 SDK
 https://github.com/uc-cdis/gen3sdk-python
 
-## Service vs Singlepart/Multipart Support
+## Upload Support
 
-| Service     | Singlepart | Multipart |
-| ----------- | ---------- | --------- |
-| Fence       | ✅         | ✅        |
-| gen3-client | ✅         | ✅        |
-| Gen3 SDK    | ✅         | ❌        |
+| Service     | Multipart | Singlepart |
+| ----------- | --------- | ---------- |
+| Fence       | ✅        | ✅         |
+| gen3-client | ✅        | ✅         |
+| Gen3 SDK    | ❌        | ✅         |
 
-Service vs Storage Support (Multipart)
+## Multipart Upload Storage Support
 
-| Service     | AWS S3 | MinIO | Wasabi | Wasabi |
-| ----------- | ------ | ----- | ------ | ------ |
-| Fence       | ✅     | ✅    |        |        |
-| gen3-client | ✅     | ✅    |        |        |
-| Gen3 SDK    | ✅     | ❌    |        |        |
+| Service     | AWS S3 | MinIO | Wasabi | Ceph |
+| ----------- | ------ | ----- | ------ | ---- |
+| Fence       | ✅     | ✅    | ✅     | ?    |
+| gen3-client | ✅     | ✅    | ✅     | ?    |
+| Gen3 SDK    | ❌     | ❌    | ❌     | ?    |
+
+## Singlepart Upload Storage Support
+
+| Service     | AWS S3 | MinIO | Wasabi | Ceph |
+| ----------- | ------ | ----- | ------ | ---- |
+| Fence       | ✅     | ✅    | ✅     | ?    |
+| gen3-client | ✅     | ✅    | ✅     | ?    |
+| Gen3 SDK    | ✅     | ✅    | ✅     | ?    |
+
