@@ -4,7 +4,7 @@ This collection of documents includes instructions on setting up, managing, and 
 
 ## Getting Started
 
-Explore the [Getting Started](./getting-started) page for steps on setting up a development environment! 
+Explore the [Getting Started](./0.-getting-started) page for steps on setting up a development environment! 
 
 # ACED Commons Deployments & Sites
 
