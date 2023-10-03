@@ -29,7 +29,7 @@
 | ----------- | ------ | ---------- | --------- | ------ | ---- |
 | Fence       | ✅     | ✅         | ❌        | ✅     | ?    |
 | gen3-client | ✅     | ✅         | ❌        | ✅     | ?    |
-| Gen3 SDK    | ❌     | ✅         | ❌        | ❌     | ?    |
+| Gen3 SDK    | ❌     | ❌         | ❌        | ❌     | ?    |
 
 ## Singlepart Upload Storage Support
 
