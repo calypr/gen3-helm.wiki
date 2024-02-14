@@ -1,0 +1,90 @@
+# Developer Updates + Changelog
+
+This page collects required updates for managing and deploying Gen3 instances.
+
+# February 2024
+
+This update includes support for ElasticSearch 7. In order to run locally the following updates are must be made:
+
+- Update Guppy and Metadata to the 2023.12 version in values.yaml:
+
+**values.yaml**
+```yaml
+# Guppy configuration
+guppy:
+  image:
+    tag: "2023.12"   <--- Update version
+
+# Metadata configuration
+metadata:
+  image:
+    tag: "2023.12"   <--- Update version
+```
+
+- Update Elasticsearch configuration in values.yaml:
+
+**values.yaml**
+```yaml
+elasticsearch:
+  replicas: 1
+  minimumMasterNodes: 1
+  securityContext:
+    fsGroup: 1000
+  persistence:
+    enabled: true
+  masterService: "gen3-elasticsearch-master"
+  esJavaOpts: "-Xms300m -Xmx300m"
+  resources:
+    requests:
+      memory: "1Gi"
+      cpu: "500m"
+    limits:
+      memory: "1Gi"
+      cpu: "600m"
+```
+
+- Pull in and apply the latest updates from the `develop` branch (recently rebased onto `upstream/master`)
+
+```sh
+git checkout develop
+git pull origin develop
+
+# Update the helm charts (helm dependency update ./helm/gen3)
+make update
+
+# Deploy the local Gen3 instance
+make local
+```
+
+- After a successful deployment you should see only one ElasticSearch pod running:
+
+```
+kgp | grep elastic
+NAME                                              READY   STATUS             RESTARTS         AGE
+elasticsearch-master-0                            1/1     Running            0                3m
+```
+
+- You can also verify the connection by exec-ing into the ETL pod and querying `gen3-elasticsearch-master:9200`:
+
+```sh
+➜ kubectl exec --stdin --tty etl -- /bin/bash
+
+root@etl:~# curl gen3-elasticsearch-master:9200
+{
+  "name" : "elasticsearch-master-0",
+  "cluster_name" : "elasticsearch",
+  "cluster_uuid" : "uLfrgGAmRK6fGmAIXq04pQ",
+  "version" : {
+    "number" : "7.17.3",
+    "build_flavor" : "default",
+    "build_type" : "docker",
+    "build_hash" : "5ad023604c8d7416c9eb6c0eadb62b14e766caff",
+    "build_date" : "2022-04-19T08:11:19.070913226Z",
+    "build_snapshot" : false,
+    "lucene_version" : "8.11.1",
+    "minimum_wire_compatibility_version" : "6.8.0",
+    "minimum_index_compatibility_version" : "6.0.0-beta1"
+  },
+  "tagline" : "You Know, for Search"
+}
+```
