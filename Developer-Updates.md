@@ -1,6 +1,6 @@
 # Developer Updates + Changelog
 
-This page collects required updates for managing and deploying Gen3 instances.
+This page collects required updates for managing and deploying Gen3 instances, along with steps for [troubleshooting](#troubleshooting) issues.
 
 # February 2024
 
