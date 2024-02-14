@@ -113,7 +113,6 @@ make: *** [deploy] Error 1
 
 2. Add the following `pelican.bucket` value under the `sower` block in values.yaml:
 
-   **values.yaml**
    ```yaml
    sower:
      pelican:
