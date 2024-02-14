@@ -88,3 +88,41 @@ root@etl:~# curl gen3-elasticsearch-master:9200
   "tagline" : "You Know, for Search"
 }
 ```
+
+# Troubleshooting
+
+## Issue: pelican-creds.yaml error blocks deployment
+
+Example:
+```sh
+➜ make development
+Checking Context...OK
+Checking Secrets...OK
+Deploying development
+Error: UPGRADE FAILED: YAML parse error on gen3/charts/sower/templates/pelican-creds.yaml: error converting YAML to JSON: yaml: line 9: could not find expected ':'
+make: *** [deploy] Error 1
+```
+
+## Fix
+
+1. Verify that the local `develop` branch is up to date
+
+    ```sh
+    git pull origin develop
+    ```
+
+2. Add the following `pelican.bucket` value under the `sower` block in values.yaml:
+
+  **values.yaml**
+  ```yaml
+  sower:
+    pelican:
+      bucket: "aced-development-pelican-bucket"
+  ```
+
+3. Update dependencies and redeploy
+
+    ```sh
+    make update
+    make development
+    ```
