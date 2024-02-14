@@ -113,12 +113,12 @@ make: *** [deploy] Error 1
 
 2. Add the following `pelican.bucket` value under the `sower` block in values.yaml:
 
-  **values.yaml**
-  ```yaml
-  sower:
-    pelican:
-      bucket: "aced-development-pelican-bucket"
-  ```
+   **values.yaml**
+   ```yaml
+   sower:
+     pelican:
+       bucket: "aced-development-pelican-bucket"
+   ```
 
 3. Update dependencies and redeploy
 
