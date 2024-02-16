@@ -125,3 +125,23 @@ make: *** [deploy] Error 1
     make update
     make development
     ```
+
+## Issue: 'field is immutable' error blocking deployment 
+
+```
+Error: UPGRADE FAILED: cannot patch "useryaml" with kind Job: Job.batch "useryaml" is invalid: spec.template:
+...
+field is immutable
+```
+
+## Fix: Delete all completed jobs and redeploy
+
+```sh
+kubectl delete jobs --field-selector status.successful=1
+make <DEPLOYMENT>
+```
+
+# Future Plans
+
+- Add a `make release` target that would create a new `release` branch off `devlop`, somewhat similar to Funnel's strategy
+- Add tests for Helm charts to be invoked during the development/release process (e.g. `make test`)
