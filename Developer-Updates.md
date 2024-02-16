@@ -103,7 +103,7 @@ Error: UPGRADE FAILED: YAML parse error on gen3/charts/sower/templates/pelican-c
 make: *** [deploy] Error 1
 ```
 
-## Fix
+## Fix: Add Pelican bucket to values.yaml
 
 1. Verify that the local `develop` branch is up to date
 
