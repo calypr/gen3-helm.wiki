@@ -4,7 +4,7 @@ This page collects required updates for managing and deploying Gen3 instances, a
 
 # February 23 2024
 
-This update includes the updated sower configuration to use different tags of the ACED ETL Pod between Development/Staging and Production. 
+This update includes the updated sower configuration to use different tags of the ACED ETL Pod between Development/Staging and Production: 
 
 - Updated Development and Staging to use the [`development` tag of the ACED ETL Pod](https://quay.io/repository/ohsu-comp-bio/aced-etl?tab=tags&tag=development)
 
