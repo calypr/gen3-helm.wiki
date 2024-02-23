@@ -6,6 +6,21 @@ This page collects required updates for managing and deploying Gen3 instances, a
 
 This update includes the updated sower configuration to use different tags of the ACED ETL Pod between Development/Staging and Production: 
 
+## Quay 
+- Development, Staging will use the **development** tag
+- Production uses a release branch strategy to lock version, separate from **main/latest** tag
+- Github branch name: **release/v0.1.0**
+- Github tag name: **v0.1.0**
+- Quay tag: **v0.1.0** ← Used in values.yaml
+- Release branch is merged back to **main** following [git-flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) convention
+  - “includes any release-focused updates — point-only bug fixes, documentation generation, etc”
+
+## Consequences
+- **main** and **latest** tags are not used in any deployments.
+- Merges to develop branch will affect both Development and Staging deployments (but not Production)
+
+## Updates
+
 - Updated Development and Staging to use the [`development` tag of the ACED ETL Pod](https://quay.io/repository/ohsu-comp-bio/aced-etl?tab=tags&tag=development)
 
 - Added required Sower lines in user.yaml for Development and Staging
