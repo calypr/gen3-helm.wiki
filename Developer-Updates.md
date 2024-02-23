@@ -2,11 +2,23 @@
 
 This page collects required updates for managing and deploying Gen3 instances, along with steps for [troubleshooting](#troubleshooting) issues.
 
-# February 2024
+# February 23 2024
+
+This update includes the updated sower configuration to use different tags of the ACED ETL Pod between Development/Staging and Production. 
+
+- Updated Development and Staging to use the [`development` tag of the ACED ETL Pod](https://quay.io/repository/ohsu-comp-bio/aced-etl?tab=tags&tag=development)
+
+- Added required Sower lines in user.yaml for Development and Staging
+
+- Increased Fence timeout to 24 hours for Development and Staging
+
+- Updated logo on Development
+
+# February 16 2024
 
 This update includes support for ElasticSearch 7. In order to run locally the following updates are must be made:
 
-- Update Guppy and Metadata to the 2023.12 version in values.yaml:
+- Updated Guppy and Metadata to the 2023.12 version in values.yaml:
 
 **values.yaml**
 ```yaml
@@ -21,7 +33,7 @@ metadata:
     tag: "2023.12"   <--- Update version
 ```
 
-- Update Elasticsearch configuration in values.yaml:
+- Updated Elasticsearch configuration in values.yaml:
 
 **values.yaml**
 ```yaml
