@@ -2,6 +2,30 @@
 
 This page collects required updates for managing and deploying Gen3 instances, along with steps for [troubleshooting](#troubleshooting) issues.
 
+# February 27 2024
+
+## Updates
+
+- Production updated with [v0.2.1 of ACED ETL Pod](https://github.com/ACED-IDP/aced_etl_pod/releases/tag/v0.2.1) (quay.io/ohsu-comp-bio/aced-etl:v0.2.1)
+- Data analysts removed from list for administrators for more realistic testing of future users
+- Tags and Images explicitly included for all services in `values.yaml` 
+
+## Issues
+
+- Required restarting pidgin service due to following JWT error resulting in `404` error when clicking download links on Explorer page:
+
+```sh
+[2024-02-27 23:51:03,874] ERROR in api: [401] - Authentication Error: Signature verification failed
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.6/site-packages/authutils/token/validate.py", line 143, in _validate_jwt
+    encoded_token, key=public_key, algorithms=["RS256"], audience=random_aud
+  ...
+  File "/usr/local/lib/python3.6/site-packages/authutils/token/validate.py", line 150, in _validate_jwt
+    raise JWTError(e)
+authutils.errors.JWTError: [401] - Authentication Error: Signature verification failed
+172.33.164.98 - - [28/Feb/2024:00:23:29 +0000] "POST /v0/submission/graphql/ HTTP/1.1" 401 66 "-" "python-requests/2.28.2" "-"
+```
+
 # February 23 2024
 
 This update includes the updated sower configuration to use different tags of the ACED ETL Pod between Development/Staging and Production: 
