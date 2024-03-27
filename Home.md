@@ -23,5 +23,6 @@ See the [User Documentation Site](https://aced-idp.github.io) for instructions o
 
 # Additional Resources
 
-- [Gen3 using Helm charts (Slides)](https://docs.google.com/document/d/16MI-WW7i-HXK3SQ9zUoqFqzHduSDqjmwwrNfgzFdvAQ/edit?usp=sharing)
-- [Gen3 Using Helm Charts (Docs)](https://docs.google.com/document/d/16MI-WW7i-HXK3SQ9zUoqFqzHduSDqjmwwrNfgzFdvAQ/edit?usp=sharing)
+- Helpful webinar by OCC and Krumware on [Implementing Gen3 Data Commons using helm charts in AWS](https://www.occ-data.org/events/2024/2/16/implement-gen3-data-commons-using-helm-charts-in-aws)
+  - [Gen3 using Helm charts (Slides)](https://docs.google.com/document/d/16MI-WW7i-HXK3SQ9zUoqFqzHduSDqjmwwrNfgzFdvAQ/edit?usp=sharing)
+  - [Gen3 Using Helm Charts (Docs)](https://docs.google.com/document/d/16MI-WW7i-HXK3SQ9zUoqFqzHduSDqjmwwrNfgzFdvAQ/edit?usp=sharing)
