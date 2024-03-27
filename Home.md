@@ -20,3 +20,8 @@ Explore the [Getting Started](./0.-getting-started) page for steps on setting up
 See the [User Documentation Site](https://aced-idp.github.io) for instructions on using the ACED site as an end user, including project management and data upload/download. 
 
 <a href="https://aced-idp.org">![Main landing page for ACED IDP](./images/main-page.png)</a>
+
+# Additional Resources
+
+- [Gen3 using Helm charts (Slides)](https://docs.google.com/document/d/16MI-WW7i-HXK3SQ9zUoqFqzHduSDqjmwwrNfgzFdvAQ/edit?usp=sharing)
+- [Gen3 Using Helm Charts (Docs)](https://docs.google.com/document/d/16MI-WW7i-HXK3SQ9zUoqFqzHduSDqjmwwrNfgzFdvAQ/edit?usp=sharing)
