@@ -39,7 +39,7 @@ postgresql:
 ## Lessons Learned :white_check_mark:
 
 - Keep production environments as "clean" as possible. Don't rush to the nearest available instances when running time sensitive builds or  workflows. Instead slow down and set up a dedicated build host separate from the production environment to minimize chances of interfering and disrupting any production environment.
-- Verify and test that a given database has a backup/redundancy system in place before uploading user data. Fortunately the impact on "external" users was low as this was an internal system, but future impacts to live Gen3 systems could absolutely impact other collaborators and institutions leading to unrecoverable loss of data and research. The importance of data integrity can not be understated in this environment.
+- Verify and test that a given database has a backup/redundancy system in place before uploading user data. Fortunately the impact on "external" users was low as this was an internal system, but future impacts to live Gen3 systems could absolutely impact other collaborators and institutions leading to unrecoverable loss of data and research. The importance of data integrity cannot be understated in this environment.
 
 ## Additional Resources :books:
 
