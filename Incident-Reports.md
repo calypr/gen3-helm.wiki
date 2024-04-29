@@ -2,6 +2,7 @@
 
 - Incident occurred: Thurs April 4, 2024 6:36 PM
 - Incident noticed: Thurs April 25, 2024
+- Incident resolved: Ongoing as of April 29, 2024 
 
 ## Overview
 
