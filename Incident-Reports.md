@@ -12,7 +12,7 @@ The CBDS system suffered a catastrophic data loss resulting in a loss of Program
 - The `persistence` value for this PostgreSQL pod was not enabled prior to the pod being evicted, resulting in the total loss of existing databases. This value would store the database contents in a [Persistent Volume](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) that would keep the data independent of the PostgreSQL pod's lifecycle.
 - Disk space was quickly reclaimed and the evicted pods were restarted. However by then the databases were lost.
 
-Disk space was initially lost due to running Bridge2AI image builds on the CBDS instance (first red flag :triangular_flag_on_post:) which began the disk space issue and led to pods being evicted by Kubernetes. While it's possible that this Node Pressure Eviction could eventually occur on the CBDS instance, the image build accelerated the issue. 
+Disk space was initially lost due to running Bridge2AI image builds on the CBDS instance (first red flag :triangular_flag_on_post:) which began the disk space issue and led to pods being evicted by Kubernetes. While it's possible that this Node Pressure Eviction could eventually occur on the CBDS instance, the image build absolutely accelerated the issue. 
 
 Both the PostgreSQL and ElasticSearch pods were part of the evicted pods, and while the ElasticSearch pod had a Persistent Volume enabled and was able to restart with data intact, the PostgreSQL pod didn’t have any such volume (second red flag :triangular_flag_on_post:) resulting in the loss of all database contents (including Indexd and Sheepdog databases).
 
