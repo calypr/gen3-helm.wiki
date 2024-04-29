@@ -4,7 +4,7 @@
 - Incident noticed: Thurs April 25, 2024
 - Incident resolved: Ongoing as of April 29, 2024 
 
-## Overview
+## Overview ❌
 
 The CBDS system suffered a catastrophic data loss resulting in a loss of Program and Project metadata on the CBDS system. Actual data files were not affected as they were stored in external databases. The Gen3 Programs and Projects to which they belonged were lost due to the following events:
 - Loss of Disk Space on the CBDS instance resulted in pods being evicted by the Kubernetes system as part of [Node-pressure Eviction](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/).
@@ -55,7 +55,7 @@ postgresql:
 - Incident noticed: Weds October 18, 2023 1:20PM
 - Incident resolved: Weds October 18, 2023 1:47 PM 
 
-## Overview
+## Overview ❌
 
 - Deployed a values.yaml file into production with an invalid certificate. The ‘global.revproxyArn’ pointed to an [AWS-issued certificate](https://us-west-2.console.aws.amazon.com/acm/home?region=us-west-2#/certificates/7c7b8efd-fd7e-42bb-b177-0cfebd1f06be) with only the wildcard domain ‘*.aced-idp.org’ that is compatible with [development.aced-idp.org](http://development.aced-idp.org/), [staging.aced-idp.org](http://staging.aced-idp.org/), but not [aced-idp.org](http://aced-idp.org/) (the root domain).
 
