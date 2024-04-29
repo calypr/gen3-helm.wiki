@@ -34,7 +34,7 @@ postgresql:
 ### Long Term Actions:
 - Add automated Postgres backups for database recoveries
 - Add external Postgres database for database redundancy
-- Add Secret Server script for managing values files in Helm. The current "ad-hoc" approach to managing Helm values files contributed to the `persistence` flag being incorrectly set to `false. A more centralized management of these files would help catch similar errors in the future before they have a chance to be deployed.
+- Add Secret Server script for managing values files in Helm. The current "ad-hoc" approach to managing Helm values files contributed to the `persistence` flag being incorrectly set to `false`. A more centralized management of these files would help catch similar errors in the future before they have a chance to be deployed.
 
 ## Lessons Learned :white_check_mark:
 
