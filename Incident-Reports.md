@@ -45,6 +45,7 @@ postgresql:
 
 - [PostgreSQL Backup and Restore](https://www.postgresql.org/docs/8.1/backup.html)
 - [PostgreSQL Automated Backup on Linux](https://wiki.postgresql.org/wiki/Automated_Backup_on_Linux)
+- [pg_dumpall](https://www.postgresql.org/docs/current/app-pg-dumpall.html)
 - [Automate backups for Amazon RDS for PostgreSQL DB instances by using AWS Batch](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/automate-backups-for-amazon-rds-for-postgresql-db-instances-by-using-aws-batch.html)
 
 ---
