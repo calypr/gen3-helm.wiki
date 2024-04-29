@@ -81,7 +81,7 @@ Listing out the changes and updates prior to deployment can help minimize the ri
 - DNS records didn’t change between deployments and were not the cause of the issue. The biggest clue to the cause of the issue was the Common Name field in the production certificate included the “*” prefix, where it should only have the root domain (see attached image for comparison). This is in line with the error shown in Chrome (“NET::ERR_CERT_COMMON_NAME_INVALID”). Firefox did not connect and showed a more generic error (“We can’t connect to the server at aced-idp.org.“).
 
 ## Additional Resources :books:
-- Amazon Issued certificate containing both the root domain and wildcards: https://us-west-2.console.aws.amazon.com/acm/home?region=us-west-2#/certificates/6a35ca1b-5afd-45c4-a8b9-58cfdbf06df7
-- AWS Certificate Manager: https://us-west-2.console.aws.amazon.com/acm/home?region=us-west-2#/certificates/list
+- [Amazon Issued certificate containing both the root domain and wildcards](https://us-west-2.console.aws.amazon.com/acm/home?region=us-west-2#/certificates/6a35ca1b-5afd-45c4-a8b9-58cfdbf06df7)
+- [AWS Certificate Manager](https://us-west-2.console.aws.amazon.com/acm/home?region=us-west-2#/certificates/list)
 
 
