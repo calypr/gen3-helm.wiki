@@ -19,7 +19,7 @@ Both the PostgreSQL and ElasticSearch pods were part of the evicted pods, and wh
 ## Resolving the Issue
 
 ### Short Term Actions:
-- Enable persistence in Postgres Pod in order to use Persistent Volumes
+- Enable persistence in the PostgreSQL Pod in order to use Persistent Volumes
 
 ```yaml
 postgresql:
