@@ -4,6 +4,17 @@ Added support for Secret Server in the Makefile on gen3-helm ohsu-develop branch
 https://github.com/ACED-IDP/gen3-helm/blob/ohsu-develop/Makefile#L94-L106
 Commands docs
 
+## Setup
+
+To get this script to work you will need to have built the venv that the click script runs from:
+```
+python -m venv venv
+source venv bin activate
+pip install -r requirements.txt
+deactivate
+``` 
+## Commands 
+
 **fetch-secret** used for replacing your Secrets-[deployment] directory with the version that is on Secret Server. 
 ex: `make fetch-secret ENV=local` where env can be local, development, production, cbds, etc. 
 
