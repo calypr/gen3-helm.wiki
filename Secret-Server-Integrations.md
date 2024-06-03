@@ -13,6 +13,9 @@ source venv bin activate
 pip install -r requirements.txt
 deactivate
 ``` 
+
+You will also have to request for access to the Secret Server account through ACC Service Ticket. Contact a member of the team to get the details for this
+
 ## Commands 
 
 **fetch-secret** used for replacing your Secrets-[deployment] directory with the version that is on Secret Server. 
